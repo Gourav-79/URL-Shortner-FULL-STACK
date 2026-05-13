@@ -1,0 +1,6 @@
+node_modules
+.env
+urls.db
+dist
+.vscode
+*.log
